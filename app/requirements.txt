@@ -1,0 +1,12 @@
+# Demo app only (no TensorFlow needed). Python 3.11 to 3.14.
+# Easiest: run setup.bat (Windows) from the project folder.
+# By hand:  pip install -r app/requirements.txt
+#
+# Windows: onnxruntime-directml runs the models on any DirectX 12 GPU and falls back to the CPU.
+# Do not install the plain "onnxruntime" package next to it: the two clash.
+gradio>=6
+onnxruntime-directml>=1.20; sys_platform == "win32"
+onnxruntime>=1.20; sys_platform != "win32"
+numpy
+opencv-python-headless
+pillow

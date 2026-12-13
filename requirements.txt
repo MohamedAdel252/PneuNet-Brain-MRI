@@ -1,0 +1,16 @@
+# Packages the notebook (notebooks/PneuNet_Brain_MRI_V2_executed.ipynb) uses.
+# The notebook is run on Kaggle, which already has all of them (the final run used TensorFlow 2.21 / Keras 3.13).
+# To run it elsewhere:  pip install -r requirements.txt
+#
+# The demo app needs only app/requirements.txt, which setup.bat installs.
+tensorflow>=2.16
+keras>=3.0
+numpy
+pandas
+opencv-python-headless
+pillow
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+kagglehub
