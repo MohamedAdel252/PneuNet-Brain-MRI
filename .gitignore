@@ -1,0 +1,40 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Gradio
+.gradio/
+app/test_scans/
+app/app_examples.zip
+flagged/
+
+# Dataset (download it from Kaggle; see README.md)
+data/
+brain-tumor-mri-dataset/
+*.zip
+
+# Outputs of local or quick test runs (final results live in outputs/V2 and models/V2)
+outputs/*.png
+outputs/*.csv
+outputs/*.json
+models/*.keras
+models/*.onnx
+
+# Old versions kept outside the repository
+_archive/
+
+# OS and Office files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+.vscode/
+.idea/
+
+# Written by setup.bat / setup.sh (which Python this computer uses)
+.pneunet_python
+.pneunet_*.tmp
