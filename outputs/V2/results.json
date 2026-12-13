@@ -1,0 +1,147 @@
+{
+  "config": {
+    "SEED": 42,
+    "IMG_SIZE": 224,
+    "BATCH_SIZE": 32,
+    "EPOCHS": 50,
+    "LR": 0.001,
+    "DROPOUT": 0.3,
+    "L2_LAMBDA": 0.001,
+    "PATIENCE": 7,
+    "THRESHOLD": 0.5,
+    "EXCLUDE_AUG": true,
+    "DUP_HAMMING": 4,
+    "DUP_BITS_USED": 4,
+    "BN_MOMENTUM": 0.9,
+    "CONCAT_MODE": "sequential",
+    "LP_MODE": "mean",
+    "MIXED_PRECISION": false,
+    "tensorflow": "2.21.0",
+    "keras": "3.13.2",
+    "split_sizes": {
+      "train": 5571,
+      "val": 690,
+      "test": 728
+    }
+  },
+  "results": {
+    "PneuNet": {
+      "accuracy": 0.9519230769230769,
+      "auc": 0.9896424735307656,
+      "sensitivity_tumor": 0.9755639097744361,
+      "specificity": 0.8877551020408163,
+      "report": {
+        "No tumor": {
+          "precision": 0.93048128342246,
+          "recall": 0.8877551020408163,
+          "f1-score": 0.9086161879895561,
+          "support": 196.0
+        },
+        "Tumor": {
+          "precision": 0.9593345656192237,
+          "recall": 0.9755639097744361,
+          "f1-score": 0.967381174277726,
+          "support": 532.0
+        },
+        "accuracy": 0.9519230769230769,
+        "macro avg": {
+          "precision": 0.9449079245208418,
+          "recall": 0.9316595059076263,
+          "f1-score": 0.937998681133641,
+          "support": 728.0
+        },
+        "weighted avg": {
+          "precision": 0.9515663742585566,
+          "recall": 0.9519230769230769,
+          "f1-score": 0.9515598318155264,
+          "support": 728.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          174,
+          22
+        ],
+        [
+          13,
+          519
+        ]
+      ],
+      "params": 159018,
+      "gmacs": 2.10659136,
+      "best_epoch": 23,
+      "train_accuracy": 0.9754083752632141,
+      "val_accuracy": 0.960869550704956,
+      "val_loss": 0.13478903472423553,
+      "inference_ms_per_image": 58.401427268981934,
+      "epochs_trained": 30,
+      "train_minutes": 35.85477552016576
+    },
+    "Baseline_CNN": {
+      "accuracy": 0.9395604395604396,
+      "auc": 0.9859789780573884,
+      "sensitivity_tumor": 0.956766917293233,
+      "specificity": 0.8928571428571429,
+      "report": {
+        "No tumor": {
+          "precision": 0.8838383838383839,
+          "recall": 0.8928571428571429,
+          "f1-score": 0.8883248730964467,
+          "support": 196.0
+        },
+        "Tumor": {
+          "precision": 0.960377358490566,
+          "recall": 0.956766917293233,
+          "f1-score": 0.9585687382297552,
+          "support": 532.0
+        },
+        "accuracy": 0.9395604395604396,
+        "macro avg": {
+          "precision": 0.922107871164475,
+          "recall": 0.924812030075188,
+          "f1-score": 0.9234468056631009,
+          "support": 728.0
+        },
+        "weighted avg": {
+          "precision": 0.9397707114688246,
+          "recall": 0.9395604395604396,
+          "f1-score": 0.9396569283861721,
+          "support": 728.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          175,
+          21
+        ],
+        [
+          23,
+          509
+        ]
+      ],
+      "params": 94273,
+      "gmacs": 0.505774208,
+      "best_epoch": 15,
+      "train_accuracy": 0.9357386231422424,
+      "val_accuracy": 0.9333333373069763,
+      "val_loss": 0.22563670575618744,
+      "inference_ms_per_image": 13.077445030212402,
+      "epochs_trained": 22,
+      "train_minutes": 4.3697307785352075
+    },
+    "mcnemar_pneunet_vs_baseline": {
+      "table": [
+        [
+          664,
+          29
+        ],
+        [
+          20,
+          15
+        ]
+      ],
+      "chi2": 1.3061224489795917,
+      "p_value": 0.2530979089471123
+    }
+  }
+}
